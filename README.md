@@ -1,5 +1,5 @@
-[README.md](https://github.com/user-attachments/files/36391886/README.md)
-# Mos-Bacon-Dawnwalker-Menu# Mos' Dawnwalker Menu
+[README.md](https://github.com/user-attachments/files/36391912/README.md)
+# Mos' Dawnwalker Menu
 
 An in-game menu for **The Blood of Dawnwalker**, in the bacon look. It is a modified version of
 [Pausewand](https://github.com/EstaxNet/Pausewand) 0.4.0.
